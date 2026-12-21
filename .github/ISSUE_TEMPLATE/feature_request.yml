@@ -1,0 +1,23 @@
+name: Feature Request
+description: Propose an improvement, extension hook, or documentation update.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or Use Case
+      description: Describe the graph-rendering scenario this request would address.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Solution
+      description: Explain the API change or behavior you have in mind. Remember renderdag-go stays zero-dependency and preserves parity with sapling-renderdag's built-in renderers.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives Considered
+      description: Describe any workarounds (for example, a custom PrefixLineRenderer or BoxDrawingGlyphs hook).
